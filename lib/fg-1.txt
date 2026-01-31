@@ -1,0 +1,57 @@
+﻿Dump of file WinDivert.dll
+
+File Type: DLL
+
+  Section contains the following exports for WinDivert.dll
+
+    00000000 characteristics
+    63291357 time date stamp Tue Sep 20 04:11:51 2022
+        0.00 version
+           1 ordinal base
+          30 number of functions
+          30 number of names
+
+    ordinal hint RVA      name
+
+          1    0 0000867F WinDivertClose
+          2    1 000086D2 WinDivertGetParam
+          3    2 000040F0 WinDivertHelperCalcChecksums
+          4    3 00005595 WinDivertHelperCompileFilter
+          5    4 0000431E WinDivertHelperDecrementTTL
+          6    5 000058B7 WinDivertHelperEvalFilter
+          7    6 000070AD WinDivertHelperFormatFilter
+          8    7 00007002 WinDivertHelperFormatIPv4Address
+          9    8 00007057 WinDivertHelperFormatIPv6Address
+         10    9 000079CB WinDivertHelperHashPacket
+         11    A 00007AF9 WinDivertHelperHtonIPv6Address
+         12    B 00007B03 WinDivertHelperHtonIpv6Address
+         13    C 00007AE4 WinDivertHelperHtonl
+         14    D 00007AEB WinDivertHelperHtonll
+         15    E 00007ADF WinDivertHelperHtons
+         16    F 00007AF4 WinDivertHelperNtohIPv6Address
+         17   10 00007AFE WinDivertHelperNtohIpv6Address
+         18   11 00007AE9 WinDivertHelperNtohl
+         19   12 00007AF2 WinDivertHelperNtohll
+         20   13 00007ADA WinDivertHelperNtohs
+         21   14 0000437A WinDivertHelperParseIPv4Address
+         22   15 0000441F WinDivertHelperParseIPv6Address
+         23   16 00005419 WinDivertHelperParsePacket
+         24   17 00007BB6 WinDivertOpen
+         25   18 000084B3 WinDivertRecv
+         26   19 000084F9 WinDivertRecvEx
+         27   1A 0000857E WinDivertSend
+         28   1B 000085B6 WinDivertSendEx
+         29   1C 00008686 WinDivertSetParam
+         30   1D 0000863B WinDivertShutdown
+
+  Summary
+
+        1000 .bss
+        1000 .data
+        1000 .edata
+        1000 .idata
+        1000 .pdata
+        3000 .rdata
+        1000 .reloc
+        8000 .text
+        1000 .xdata
